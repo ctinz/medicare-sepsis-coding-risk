@@ -1,0 +1,24 @@
+# Large raw data files
+medicare_ipps_*.csv
+medicare_ipps_*.png
+
+# Reports and slides
+*.docx
+*.pdf
+*.pptx
+
+# Model binaries and cache
+sepsis_models/*.joblib
+sepsis_models/cache/
+sepsis_models/fixed_split.json
+
+# Notebooks and HTML exports
+*.ipynb
+*.html
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Archive
+Archive/
